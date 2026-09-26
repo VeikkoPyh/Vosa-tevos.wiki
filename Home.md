@@ -1,8 +1,11 @@
-The Global Citizen Language Project (Vosa-tevos) 
+The Global Language Project (Vosa-tevos) 
+
+Vosa tevos, a new and easy constructed language developed by Veikko J. Pyhtilä, 1990-2026, Finland
 
 Hello! 
 
 Welcome to Vosa tevos group: 
+
 [Ekovisterlo with Vosa tevos](https://ekovisterlo.blogspot.com/p/ekovisterlo-home-page-etusivu.html)
 
 I am driven by a vision: the world needs a truly easy, international auxiliary language so that no one has to struggle with complex natural languages like English. 
